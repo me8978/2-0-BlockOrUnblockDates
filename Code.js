@@ -2,7 +2,7 @@
 
 
 
-
+//version 3.0 adding Jenny
 
 // Guide emails mapping
 const guideEmails = {
@@ -10,16 +10,18 @@ const guideEmails = {
     'Juliana': 'juliana.nungo98@gmail.com',
     'Julien': 'guichardjulien98@gmail.com',
     'Andres': 'andresfelipeortiz273@gmail.com',
-    'Jorge': 'felipe.garcia8906@gmail.com'
+    'Jorge': 'felipe.garcia8906@gmail.com',
+    'Jenny': 'jenny.rodriguez.pp@gmail.com'
 };
 
 // Guide calendar IDs mapping
 const guideCalendarIds = {
     'Samael': '8ca1371ba96da33861b43da47b51366290f3b4cbc478afaa6a07e486db219258@group.calendar.google.com',
-    'Juliana': 'a64584ecb93ed234d13093f577682c769adcaab07c8222fcee87d9b5c881841e@group.calendar.google.com',
+    'Juliana': 'a64584ecb93ed234d13093f577682c769adcaab07c82222fcee87d9b5c881841e@group.calendar.google.com',
     'Julien': '7728733444cbf785529bfda8f456073a4db855d2d039fd86ee6b9617b093e2fc@group.calendar.google.com',
     'Andres': '6b27b7c68491646562d01d368625d05016dd71e0e7540b82219e82ae7bc75847@group.calendar.google.com',
-    'Jorge': 'a2318ad7276d6f6f18861c341e241e2a950cb268010e0f7aebb60851657d7e0f@group.calendar.google.com'
+    'Jorge': 'a2318ad7276d6f6f18861c341e241e2a950cb268010e0f7aebb60851657d7e0f@group.calendar.google.com',
+    'Jenny': '43f06e30a597d264f208c7929944062e087192a688b58498877524e4d6a1d82e@group.calendar.google.com'
 };
 
 // Spreadsheet ID where availability is stored
